@@ -1,0 +1,6 @@
+backend/
+frontend/
+.git/
+.gitignore
+*.md
+docker-compose.yml

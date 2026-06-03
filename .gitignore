@@ -1,0 +1,75 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+.venv/
+venv/
+ENV/
+env/
+lib/
+lib64/
+
+# Next.js build output
+.next/
+out/
+build/
+dist/
+.giit
+
+# Python build/cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+htmlcov/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Environment variables (Sensitive)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+logs
+*.log
+pip-log.txt
+pip-delete-this-directory.txt
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+.pydevproject
+.settings/
+.agents
+
+# Testing
+.nyc_output
+coverage/
+
+# Misc
+.vercel
+.turbo
+*.tsbuildinfo
+next-env.d.ts
